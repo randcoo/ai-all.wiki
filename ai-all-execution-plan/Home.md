@@ -9,6 +9,20 @@
 |------|------|
 | [PLAN.md](PLAN.md) | **主协调文件**：全局规则、依赖 DAG、6 会话分组（精确到行号的只读清单）、两个 critical、进度账本、负面清单 |
 | [references/issues-dump.md](references/issues-dump.md) | 24 个子 issue 完整正文（#7–#30），PLAN 里行号证据的出处 |
+| [HOW-TO-USE.md](HOW-TO-USE.md) | 怎么用现成 skill（blueprint / openspec / orch-* / context-budget）升级本套件 |
+| [vendor/blueprint/](vendor/blueprint) | blueprint skill 原文（en+zh）+ 出处/pin，vendor 进来使 wiki 自包含 |
+
+## 现成 skill 速查 / Ready-made skills
+
+你这套需求里"有现成方案"的部分（详见 [HOW-TO-USE.md](HOW-TO-USE.md)）：
+
+| 需求 | 现成 skill | 来源 |
+|---|---|---|
+| 多会话冷启动计划（升级 PLAN.md） | **`blueprint`** | community 上游，ECC 自带（见 [vendor](vendor/blueprint)） |
+| 多 issue 任务图 + 并发实现 + 合并 | **`implement-spec`**（matt） | task graph + 背景 subagent |
+| 单 issue 进做（缺陷/新功能） | `orch-fix-defect` / `orch-add-feature` | ECC |
+| 会话中途盯上下文余量 | `context-budget` | ECC |
+| spec 生成/发布 | `to-spec` / `to-tickets` | matt（openspec 线） |
 | [prompts/A.md](prompts/A.md) … [prompts/F.md](prompts/F.md) | 6 个会话的**可直接粘给 Codex 的实例化提示词**（已填好只读清单 + 目标 + 边界） |
 
 ## 怎么用 / How to use
