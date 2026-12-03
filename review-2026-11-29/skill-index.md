@@ -6,11 +6,11 @@
 
 | # | 技能 | 产出 | 结果页 |
 |---|------|------|--------|
-| 1 | `improve-codebase-architecture` | 9 个 deepening 候选（双验证代理 + 逐行证据） | [中文](Nexa-Architecture-Review-2026-11-29-zh) ｜ [EN](Nexa-Architecture-Review-2026-11-29-en) |
-| 2 | `code-review` | 双轴并行评审（Standards / Spec，固定点 `main`） | [结果](Nexa-Code-Review-2026-11-29) |
-| 3 | `domain-modeling` | CONTEXT.md 术语 × 代码现实核对、缺失词、ADR 缺口、3 条可粘贴修订 | [结果](Nexa-Domain-Model-Review-2026-11-29) |
-| 4 | `codebase-design`（DEEPENING 方法） | 9 候选的依赖分类、seam 判定、replace-don't-layer 测试策略、顺序 | [结果](Nexa-Deepening-Plan-2026-11-29) |
-| 5 | `retro`（风格基线 `writing-for-agents`） | 7 项环境改进建议，按严重度排序 | [结果](Nexa-Retro-2026-11-29) |
+| 1 | `improve-codebase-architecture` | 9 个 deepening 候选（双验证代理 + 逐行证据） | [中文](architecture-zh) ｜ [EN](architecture-en) |
+| 2 | `code-review` | 双轴并行评审（Standards / Spec，固定点 `main`） | [结果](code-review) |
+| 3 | `domain-modeling` | CONTEXT.md 术语 × 代码现实核对、缺失词、ADR 缺口、3 条可粘贴修订 | [结果](domain-model) |
+| 4 | `codebase-design`（DEEPENING 方法） | 9 候选的依赖分类、seam 判定、replace-don't-layer 测试策略、顺序 | [结果](deepening) |
+| 5 | `retro`（风格基线 `writing-for-agents`） | 7 项环境改进建议，按严重度排序 | [结果](retro) |
 
 ## 需要用户参与（暂挂）
 

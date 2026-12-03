@@ -1,6 +1,6 @@
 # Nexa Architecture Review (2026-11-29)
 
-> 中文版：[Nexa 架构评审 2026-11-29](Nexa-Architecture-Review-2026-11-29-zh)
+> 中文版：[Nexa 架构评审 2026-11-29](architecture-zh)
 
 **Scope**: the Nexa backend and frontend in `randcoo/ai-all`. Read-only exploration; no repository files were modified. Recent change pressure weighted: review queue, provider execution, prompt/skill/model profile registries, settings, github app, the PostgreSQL baseline, and the in-flight `review-synthesis` change.
 

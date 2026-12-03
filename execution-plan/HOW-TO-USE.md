@@ -1,7 +1,7 @@
 # HOW-TO-USE — 用 blueprint 升级本协调套件
 
 > 本文件回答：你手搓的 [PLAN.md](PLAN.md)（共享状态 + 6 会话 + 进度账本）怎么**接上现成的 blueprint skill**，省人力且更稳。
-> blueprint 原文见 [vendor/blueprint/SKILL.md](vendor/blueprint/SKILL.md)（英文）/ [SKILL.zh.md](vendor/blueprint/SKILL.zh.md)（中文）。
+> blueprint 原文见 [blueprint.md](blueprint.md)（英文）/ [SKILL.zh.md](blueprint-zh.md)（中文）。
 
 ## 一句话定位
 

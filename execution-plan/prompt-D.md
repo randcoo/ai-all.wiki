@@ -10,7 +10,7 @@
 1) PLAN（协调文件）→ 会话 D 一节（D1 范围）
 2) CONTEXT.md（finding、issue_type、agent runner 等词）
 3) AGENTS.md（重点 §5 双运行时、§6 前端、§7、§10）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #16/#17/#18）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #16/#17/#18）
 
 【只读清单】
 - frontend/src/modules/agent-runner/AgentRunnerPage.tsx:59-129   （#16 loaders/poll effect）
@@ -48,7 +48,7 @@
 1) PLAN（协调文件）→ 会话 D 一节（D2 范围）
 2) CONTEXT.md（console、model profile、prompt template、skill bundle、registry 等词）
 3) AGENTS.md（重点 §6 前端、§5、§7、§10）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #26）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #26）
 
 【只读清单】
 - frontend/src/modules/（当前只有 agent-runner；控制台 9 组 API 无 UI）

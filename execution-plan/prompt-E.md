@@ -10,7 +10,7 @@
 1) PLAN（协调文件）→ 会话 E 一节（E1 范围）
 2) CONTEXT.md（task、diff、engine、env allowlist 等词）
 3) AGENTS.md（重点 §3.3 子进程、§3 安全、§7、§10）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #12/#14/#19）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #12/#14/#19）
 
 【只读清单】
 - #12：backend/.../tasks.py:25-32(qoder env)、:66-81(git env)、:167-184(read_repo_diff)；
@@ -45,7 +45,7 @@
 1) PLAN（协调文件）→ 会话 E 一节（E2 范围）
 2) CONTEXT.md（retention、bootstrap role、recovery、e2e 等词）
 3) AGENTS.md（重点 §7、§9 文档、§10；PG schema 纪律）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #20/#28/#29）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #20/#28/#29）
 
 【只读清单】
 - #20：backend/db/bootstrap_roles.sql；alembic/versions/0001_baseline.py:146-165,218；

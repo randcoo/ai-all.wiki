@@ -1,6 +1,6 @@
 # Nexa Deepening 计划（DEEPENING 方法）（2026-11-29）
 
-> 技能：`codebase-design` 的 DEEPENING 方法 ｜ 对[架构评审](Nexa-Architecture-Review-2026-11-29-zh)的 9 个候选逐一应用：依赖分类（in-process / local-substitutable / ports & adapters / mock）、seam 纪律（一个 adapter = 假想 seam，两个 = 真 seam；内部 seam vs 外部 seam）、测试策略（replace, don't layer）。
+> 技能：`codebase-design` 的 DEEPENING 方法 ｜ 对[架构评审](architecture-zh)的 9 个候选逐一应用：依赖分类（in-process / local-substitutable / ports & adapters / mock）、seam 纪律（一个 adapter = 假想 seam，两个 = 真 seam；内部 seam vs 外部 seam）、测试策略（replace, don't layer）。
 > Agent report kept verbatim in English.
 
 ---

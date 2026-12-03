@@ -14,7 +14,7 @@
 【前置】本会话依赖 E3（会话 A）的 provider-execution 面已稳定。
 若 A 未完成，先做 A；#8 本身（k8s 权限）可先独立修。
 
-【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #8/#9/#10）
+【只读清单】（行号证据见 PLAN issues-dump.md 的 #8/#9/#10）
 - k8s/k8s.yaml                                            （#8：securityContext 的 SYS_ADMIN / privileged / 宿主路径挂载）
 - backend/app/modules/agent_runner/provider_execution.py:449-455   （正确的 allowlist env 范例）
 - worker/鉴权相关路由 + backend/main.py（鉴权接线）

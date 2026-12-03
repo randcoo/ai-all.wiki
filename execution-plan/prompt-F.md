@@ -10,7 +10,7 @@
 1) PLAN（协调文件）→ 会话 F 一节（F1 范围）
 2) CONTEXT.md
 3) AGENTS.md（重点 §9 文档、§10）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #27）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #27）
 
 【只读清单】
 - docs/PRD.md s2/s3（非目标：禁外部 DB / GitHub App / webhook）
@@ -42,7 +42,7 @@
 1) PLAN（协调文件）→ 会话 F 一节（F2 范围）
 2) CONTEXT.md（reviewer pod、task lease、reaper、synthesis 等词）
 3) AGENTS.md（重点 §3、§5、§7、§9、§10；PG schema 纪律）
-4) 下方【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #25）
+4) 下方【只读清单】（行号证据见 PLAN issues-dump.md 的 #25）
 
 【只读清单】
 - docs/adr/0003-fixed-reviewer-pods-with-task-leases.md（Status: Accepted，但未实现）

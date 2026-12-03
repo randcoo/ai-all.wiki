@@ -1,6 +1,6 @@
 # Nexa 架构评审（2026-11-29）
 
-> English version: [Nexa Architecture Review 2026-11-29](Nexa-Architecture-Review-2026-11-29-en)
+> English version: [Nexa Architecture Review 2026-11-29](architecture-en)
 
 **范围**：`randcoo/ai-all` 的 Nexa 后端与前端。只读探索，未改动仓库文件。加权近期变更：review queue、provider execution、prompt/skill/model profile registries、settings、github app、PostgreSQL baseline，以及进行中的 `review-synthesis` 变更。
 

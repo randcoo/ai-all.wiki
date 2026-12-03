@@ -2,7 +2,7 @@
 
 > **用途**："共享状态 + 新鲜会话"策略的协调文件。每个新 Codex 会话开工前**只读**本文件 + `CONTEXT.md` + 本会话标注的"只读清单"，不要重新啃全仓。会话结束时把进展回填本文件"进度账本"。
 >
-> **数据源**：[issues-dump.md](references/issues-dump.md)（24 个子 issue 完整正文，2026-11-29 只读审计 @ `feat/human-approved-inline-reviews`）。行号均指向该工作树。
+> **数据源**：[issues-dump.md](issues-dump.md)（24 个子 issue 完整正文，2026-11-29 只读审计 @ `feat/human-approved-inline-reviews`）。行号均指向该工作树。
 >
 > **30 个开放 issue** = 6 个 Epic（#1–#6）+ 24 个子 issue（#7–#13、#15–#30）。
 
@@ -19,7 +19,7 @@
 - **§3.3**：Qoder/子进程调用必须 `固定 argv + 超时 + 进程组 kill + 最小 env`，**不得经 Bash**；PR 内容视为不可信。
 - **完成标准（§10）**：只有"每个勾选的验收门都有证据"时 issue 才能关。
 
-**每个会话开工提示词模板**（直接粘给 Codex；已实例化版本见 [prompts/](prompts/A.md)）：
+**每个会话开工提示词模板**（直接粘给 Codex；已实例化版本见 [](prompt-A.md)）：
 
 ```
 这是 Nexa（PR 审查平台）项目。先按顺序只读：
@@ -65,7 +65,7 @@
 
 ## 2. 会话分组（6 个可并行会话）
 
-> 每个分组的**实例化提示词**在 [prompts/](prompts/A.md)；行号证据出处在 [issues-dump.md](references/issues-dump.md)。
+> 每个分组的**实例化提示词**在 [](prompt-A.md)；行号证据出处在 [issues-dump.md](issues-dump.md)。
 
 ### 会话 A — Epic #3「Provider Execution 完成」（前置，先做）
 - **目标**：把工作树上"未提交的 provider-execution 改动"收尾、提交，补齐执行完成态（claim→provider→complete/fail），让它成为后续 worker/鉴权可依赖的稳定面。

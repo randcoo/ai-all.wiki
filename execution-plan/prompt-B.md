@@ -11,7 +11,7 @@
 3) AGENTS.md（重点 §3 安全、§7 fail-before/fix-after、§10 完成标准）
 4) 下方【只读清单】
 
-【只读清单】（行号证据见 PLAN references/issues-dump.md 的 #7/#11/#13）
+【只读清单】（行号证据见 PLAN issues-dump.md 的 #7/#11/#13）
 - backend/app/modules/agent_runner/publication.py        （#7：自动批准未过审 findings 的根因）
 - backend/app/modules/agent_runner/router.py             （发布/批准路由）
 - backend/tests/test_publication.py（若存在）
